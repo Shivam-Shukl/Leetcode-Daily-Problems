@@ -20,12 +20,12 @@ public:
             {
                 i++;
             }
-            cout<<i;
+         
             while(!is(s[j]) && j>=0 && i<j)
             {
                 j--;
             }
-            cout<<","<<j;
+         
             swap(s[i],s[j]);
             i++,j--;
         }
