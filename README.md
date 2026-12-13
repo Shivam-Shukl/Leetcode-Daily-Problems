@@ -191,6 +191,7 @@
 | [0189-rotate-array](https://github.com/Shivam-Shukl/Leetcode-Daily-Problems/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Shivam-Shukl/Leetcode-Daily-Problems/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Shivam-Shukl/Leetcode-Daily-Problems/tree/master/0344-reverse-string) |
+| [0345-reverse-vowels-of-a-string](https://github.com/Shivam-Shukl/Leetcode-Daily-Problems/tree/master/0345-reverse-vowels-of-a-string) |
 | [0349-intersection-of-two-arrays](https://github.com/Shivam-Shukl/Leetcode-Daily-Problems/tree/master/0349-intersection-of-two-arrays) |
 | [0392-is-subsequence](https://github.com/Shivam-Shukl/Leetcode-Daily-Problems/tree/master/0392-is-subsequence) |
 | [0611-valid-triangle-number](https://github.com/Shivam-Shukl/Leetcode-Daily-Problems/tree/master/0611-valid-triangle-number) |
@@ -325,6 +326,7 @@
 | [0171-excel-sheet-column-number](https://github.com/Shivam-Shukl/Leetcode-Daily-Problems/tree/master/0171-excel-sheet-column-number) |
 | [0242-valid-anagram](https://github.com/Shivam-Shukl/Leetcode-Daily-Problems/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Shivam-Shukl/Leetcode-Daily-Problems/tree/master/0344-reverse-string) |
+| [0345-reverse-vowels-of-a-string](https://github.com/Shivam-Shukl/Leetcode-Daily-Problems/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/Shivam-Shukl/Leetcode-Daily-Problems/tree/master/0392-is-subsequence) |
 | [0696-count-binary-substrings](https://github.com/Shivam-Shukl/Leetcode-Daily-Problems/tree/master/0696-count-binary-substrings) |
 | [0761-special-binary-string](https://github.com/Shivam-Shukl/Leetcode-Daily-Problems/tree/master/0761-special-binary-string) |
